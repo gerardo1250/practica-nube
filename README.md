@@ -13,3 +13,5 @@ Este repositorio está destinado a almacenar mis ejercicios prácticos y program
 | :--- | :--- |
 | GitHub Web | Gestión de repositorio y documentación |
 | Google Colab | Desarrollo y pruebas en Python |
+
+
